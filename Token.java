@@ -1,7 +1,7 @@
-package com.craftinginterpreters.lox;
+package jlox;
 
-class Token(){
-  final Token type;
+class Token{
+  final TokenType type;
   final String lexeme;
   final Object literal;
   final int line;
