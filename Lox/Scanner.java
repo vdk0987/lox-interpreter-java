@@ -1,10 +1,10 @@
-package jlox;
+package jlox.Lox;
 
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import static jlox.TokenType.*;
+import static jlox.Lox.TokenType.*;
 
 public class Scanner {
   private final String source;
